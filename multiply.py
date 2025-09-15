@@ -3,4 +3,4 @@ b = 7
 
 result = a * b
 
-print("The result of multiplication is:", result)
+print("The result of multiplication is:", result) #wow great
